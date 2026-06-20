@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Random People Directory</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>People Directory</h1>
+      <p class="subtitle">Powered by randomuser.me</p>
+    </header>
+
+    <main class="container">
+      <section class="controls">
+        <div class="field">
+          <label for="count">How many people</label>
+          <select id="count">
+            <option value="6">6</option>
+            <option value="12" selected>12</option>
+            <option value="24">24</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="gender">Gender</label>
+          <select id="gender">
+            <option value="">Any</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+          </select>
+        </div>
+
+        <div class="field grow">
+          <label for="search">Search by name</label>
+          <input type="text" id="search" placeholder="Type a name…" />
+        </div>
+
+        <button id="fetchBtn" class="primary-btn">Get People</button>
+      </section>
+
+      <section id="status" class="status" aria-live="polite"></section>
+
+      <section id="results" class="results"></section>
+    </main>
+
+    <div id="modalOverlay" class="modal-overlay hidden">
+      <div class="modal" id="modalContent"></div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
